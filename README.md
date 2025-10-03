@@ -69,4 +69,8 @@ sqlite3 (incluido en Python)
 jupyter
 
 
+Participantes:
+Guillermo German jalil
+Sabrina Ianni lucio
+
 
